@@ -1,10 +1,22 @@
 {
-  "id": "2026-12-24-520",
-  "enabled": false,
+  "id": "2026-12-24-2244",
+  "enabled": true,
   "title": "公告",
-  "message": "",
+  "message": "有 Bug 可以去抖音群联系作者",
+  "content": "有 Bug 可以去抖音群联系作者",
   "latestBuild": 117,
   "buttonEnabled": false,
   "buttonTitle": "查看",
   "buttonURL": ""
 }
+
+
+
+
+
+
+
+
+
+
+
