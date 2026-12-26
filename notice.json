@@ -2,12 +2,12 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.2.3更新:\nQPE副卡省电修复，先锁46011再改版本号\nABCD恢复残留清干净\n已中招先恢复QPE省电重启，再用新版",
+  "content": "5.2.4更新:\n新增MEP模式开关，双eSIM一起锁定\n公告排版左对齐\n更新提醒修复，有新版每次打开都会提醒",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-26-523",
-  "latestBuild": 118,
-  "message": "5.2.3更新:\nQPE副卡省电修复，先锁46011再改版本号\nABCD恢复残留清干净\n已中招先恢复QPE省电重启，再用新版",
+  "id": "2026-12-26-524",
+  "latestBuild": 119,
+  "message": "5.2.4更新:\n新增MEP模式开关，双eSIM一起锁定\n公告排版左对齐\n更新提醒修复，有新版每次打开都会提醒",
   "title": "公告",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping"
 }
