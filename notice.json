@@ -4,7 +4,7 @@
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
   "content": "MEP模式单卡锁不了有Bug，明天会更新5.2.5版本大修复",
   "enabled": true,
-  "everyLaunch": true,
+  "everyLaunch": false,
   "id": "2026-12-27-mep-bug",
   "latestBuild": 119,
   "message": "MEP模式单卡锁不了有Bug，明天会更新5.2.5版本大修复",
