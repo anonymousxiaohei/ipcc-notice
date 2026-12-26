@@ -25,6 +25,26 @@
       "enabled": false,
       "imageURL": "",
       "linkURL": ""
+    },
+    {
+      "enabled": true,
+      "imageURL": "https://raw.githubusercontent.com/anonymousxiaohei/ipcc-notice/main/ad1.jpg",
+      "linkURL": "https://www.xgkjgsm.com"
+    },
+    {
+      "enabled": false,
+      "imageURL": "",
+      "linkURL": ""
+    },
+    {
+      "enabled": false,
+      "imageURL": "",
+      "linkURL": ""
+    },
+    {
+      "enabled": false,
+      "imageURL": "",
+      "linkURL": ""
     }
   ]
 }
