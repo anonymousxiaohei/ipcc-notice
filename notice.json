@@ -4,7 +4,7 @@
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
   "content": "5.2.2更新:\n免漫游免+86新增D组，\nA/B/C没生效再试D组；\n多一组方案，多一份保障",
   "enabled": true,
-  "everyLaunch": true,
+  "everyLaunch": false,
   "id": "2026-12-26-522",
   "latestBuild": 118,
   "message": "5.2.2更新:\n免漫游免+86新增D组，\nA/B/C没生效再试D组；\n多一组方案，多一份保障",
