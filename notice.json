@@ -2,12 +2,12 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.2.2更新:\n免漫游免+86新增D组，\nA/B/C没生效再试D组；\n多一组方案，多一份保障",
+  "content": "5.2.3更新:\nQPE副卡省电修复，先锁46011再改版本号\nABCD恢复残留清干净\n已中招先恢复QPE省电重启，再用新版",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-26-522",
+  "id": "2026-12-26-523",
   "latestBuild": 118,
-  "message": "5.2.2更新:\n免漫游免+86新增D组，\nA/B/C没生效再试D组；\n多一组方案，多一份保障",
+  "message": "5.2.3更新:\nQPE副卡省电修复，先锁46011再改版本号\nABCD恢复残留清干净\n已中招先恢复QPE省电重启，再用新版",
   "title": "公告",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping"
 }
