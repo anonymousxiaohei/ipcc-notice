@@ -4,7 +4,7 @@
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
   "content": "5.3.1 更新：修复 5GA 助手开启失败；修复状态栏自定义乱码；重启后打开App自动恢复状态栏修改。强烈建议更新。",
   "enabled": true,
-  "everyLaunch": true,
+  "everyLaunch": false,
   "id": "2026-12-27-v531",
   "latestBuild": 130,
   "message": "5.3.1 更新：修复 5GA 助手开启失败；修复状态栏自定义乱码；重启后打开App自动恢复状态栏修改。强烈建议更新。",
