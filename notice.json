@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "MEP模式单卡锁不了有Bug，明天会更新5.2.5版本大修复",
+  "content": "5.2.5 更新：全目录锁、档案对比、注销重读；MEP 单卡锁修复，手动区去掉 MEP。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-27-mep-bug",
+  "id": "2026-12-27-v525",
   "latestBuild": 119,
-  "message": "MEP模式单卡锁不了有Bug，明天会更新5.2.5版本大修复",
-  "title": "公告",
+  "message": "5.2.5 更新：全目录锁、档案对比、注销重读；MEP 单卡锁修复，手动区去掉 MEP。强烈建议更新。",
+  "title": "5.2.5 更新",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -46,5 +46,6 @@
       "imageURL": "",
       "linkURL": ""
     }
-  ]
+  ],
+  "latestVersion": "5.2.5"
 }
