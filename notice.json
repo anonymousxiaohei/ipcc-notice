@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.3 更新：新增运营商 5GA 助手（美版 iPhone 18 Pro Max 专属）；修复开启 5GA 后打不了电话（PLMN 归属域可选）；与自动/手动/18手动三区兼容合并；授权判定与目录锁检查强化。强烈建议更新。",
+  "content": "5.3.1 更新：修复 5GA 助手开启失败；修复状态栏自定义乱码；重启后打开App自动恢复状态栏修改。强烈建议更新。",
   "enabled": true,
   "everyLaunch": true,
-  "id": "2026-12-27-v53",
-  "latestBuild": 126,
-  "message": "5.3 更新：新增运营商 5GA 助手（美版 iPhone 18 Pro Max 专属）；修复开启 5GA 后打不了电话（PLMN 归属域可选）；与自动/手动/18手动三区兼容合并；授权判定与目录锁检查强化。强烈建议更新。",
-  "title": "5.3 更新",
+  "id": "2026-12-27-v531",
+  "latestBuild": 130,
+  "message": "5.3.1 更新：修复 5GA 助手开启失败；修复状态栏自定义乱码；重启后打开App自动恢复状态栏修改。强烈建议更新。",
+  "title": "5.3.1 更新",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.3"
+  "latestVersion": "5.3.1"
 }
