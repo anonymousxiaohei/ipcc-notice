@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.3.2 更新：5GA助手同步上游1.3.6修复，防回写锁、IMS归属域、双卡防串号；新增问题指南与日志体检。强烈建议更新。",
+  "content": "5.3.3 更新：同步上游5GA 1.4.0，四家独立5G开关、移动非46000通话修复、安全备份恢复、运营商版本对齐。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
   "id": "2026-12-27-v532",
-  "latestBuild": 134,
-  "message": "5.3.2 更新：5GA助手同步上游1.3.6修复，防回写锁、IMS归属域、双卡防串号；新增问题指南与日志体检。强烈建议更新。",
-  "title": "5.3.2 更新",
+  "latestBuild": 138,
+  "message": "5.3.3 更新：同步上游5GA 1.4.0，四家独立5G开关、移动非46000通话修复、安全备份恢复、运营商版本对齐。强烈建议更新。",
+  "title": "5.3.3 更新",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.3.2"
+  "latestVersion": "5.3.3"
 }
