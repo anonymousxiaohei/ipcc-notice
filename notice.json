@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.4.1更新：修复独立5G变灰出不来，自动绑包恢复；独立通话开关恢复可见默认关；断链不再中止；国外卡兼容；卡类型改QPE模式/MEP模式/无卡贴。强烈建议更新。",
+  "content": "5.4.0/5.4.1独立5G开关可能变灰，正在修复。受影响请先退回5.3.4，或等待新版公告。不要重复执行。",
   "enabled": true,
   "everyLaunch": false,
   "id": "2026-12-28-v541-build159",
   "latestBuild": 159,
-  "message": "5.4.1更新：修复独立5G变灰出不来，自动绑包恢复；独立通话开关恢复可见默认关；断链不再中止；国外卡兼容；卡类型改QPE模式/MEP模式/无卡贴。强烈建议更新。",
-  "title": "5.4.1更新",
+  "message": "5.4.0/5.4.1独立5G开关可能变灰，正在修复。受影响请先退回5.3.4，或等待新版公告。不要重复执行。",
+  "title": "5.4.0/5.4.1有Bug等待修复",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
