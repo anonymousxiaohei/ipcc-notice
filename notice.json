@@ -2,14 +2,14 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.3.4 更新：修复打电话断网回落LTE，VoNR开关可见默认关、VoLTE默认开，IMS归属域逐卡修复，新增PLMN自定义输入，强化目录锁防系统强制更新，新增国行1:1一键入口。强烈建议更新。",
+   "content":"5.4.0更新：独立5G改版首次向导之后一屏；三路线合一独立5G/5GA助手/基带写入；单卡双卡QPE/MEP/普通卡分清；同步1.4.1修复74.0打不了电话；VoNR开关恢复默认关；一键先清后写失败回滚；工具页按问题找日志可收纳清空。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-28-v534-build142",
-  "latestBuild": 142,
-  "message": "5.3.4 更新：修复打电话断网回落LTE，VoNR开关可见默认关、VoLTE默认开，IMS归属域逐卡修复，新增PLMN自定义输入，强化目录锁防系统强制更新，新增国行1:1一键入口。强烈建议更新。",
-  "title": "5.3.4 更新",
-  "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
+"id":"2026-12-28-v540-build155",
+"latestBuild":155,
+"message":"5.4.0更新：独立5G改版首次向导之后一屏；三路线合一独立5G/5GA助手/基带写入；单卡双卡QPE/MEP/普通卡分清；同步1.4.1修复74.0打不了电话；VoNR开关恢复默认关；一键先清后写失败回滚；工具页按问题找日志可收纳清空。强烈建议更新。",
+"title":"5.4.0更新",
+"pingURL":"https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
       "enabled": true,
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.3.4"
+"latestVersion": "5.4.0"
 }
