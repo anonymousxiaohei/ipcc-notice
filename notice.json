@@ -2,14 +2,14 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-   "content":"5.4.0更新：独立5G改版首次向导之后一屏；三路线合一独立5G/5GA助手/基带写入；单卡双卡QPE/MEP/普通卡分清；同步1.4.1修复74.0打不了电话；VoNR开关恢复默认关；一键先清后写失败回滚；工具页按问题找日志可收纳清空。强烈建议更新。",
+  "content": "5.4.1更新：修复独立5G变灰出不来，自动绑包恢复；独立通话开关恢复可见默认关；断链不再中止；国外卡兼容；卡类型改QPE模式/MEP模式/无卡贴。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
-"id":"2026-12-28-v540-build155",
-"latestBuild":155,
-"message":"5.4.0更新：独立5G改版首次向导之后一屏；三路线合一独立5G/5GA助手/基带写入；单卡双卡QPE/MEP/普通卡分清；同步1.4.1修复74.0打不了电话；VoNR开关恢复默认关；一键先清后写失败回滚；工具页按问题找日志可收纳清空。强烈建议更新。",
-"title":"5.4.0更新",
-"pingURL":"https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
+  "id": "2026-12-28-v541-build159",
+  "latestBuild": 159,
+  "message": "5.4.1更新：修复独立5G变灰出不来，自动绑包恢复；独立通话开关恢复可见默认关；断链不再中止；国外卡兼容；卡类型改QPE模式/MEP模式/无卡贴。强烈建议更新。",
+  "title": "5.4.1更新",
+  "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
       "enabled": true,
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-"latestVersion": "5.4.0"
+  "latestVersion": "5.4.1"
 }
