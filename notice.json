@@ -4,7 +4,7 @@
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
   "content": "5.4.1修复版：独立5G变灰已修复；单卡/MEP/QPE/无卡贴兼容；残留预检。仍灰先恢复默认重启再一键。强烈建议更新。",
   "enabled": true,
-  "everyLaunch": false,
+  "everyLaunch": true,
   "id": "2026-12-28-v541-build165",
   "latestBuild": 196,
   "message": "5.4.1修复版：独立5G变灰已修复；单卡/MEP/QPE/无卡贴兼容；残留预检。仍灰先恢复默认重启再一键。强烈建议更新。",
