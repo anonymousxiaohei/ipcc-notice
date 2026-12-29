@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.4.1修复版：独立5G变灰已修复；单卡/MEP/QPE/无卡贴兼容；残留预检。仍灰先恢复默认重启再一键。强烈建议更新。",
+  "content": "5.4.4修复版：卡贴/MEP假身份保留修复，LTE打不了电话修复；残留深清，五链接断链不再整单回滚；基带写入移到第二位。强烈建议更新。",
   "enabled": true,
   "everyLaunch": true,
-  "id": "2026-12-28-v541-build165",
+  "id": "2026-12-29-v544-build196",
   "latestBuild": 196,
-  "message": "5.4.1修复版：独立5G变灰已修复；单卡/MEP/QPE/无卡贴兼容；残留预检。仍灰先恢复默认重启再一键。强烈建议更新。",
-  "title": "5.4.1修复版",
+  "message": "5.4.4修复版：卡贴/MEP假身份保留修复，LTE打不了电话修复；残留深清，五链接断链不再整单回滚；基带写入移到第二位。强烈建议更新。",
+  "title": "5.4.4修复版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
