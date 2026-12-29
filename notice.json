@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.4.4修复版：卡贴/MEP假身份保留修复，LTE打不了电话修复；残留深清，五链接断链不再整单回滚；基带写入移到第二位。强烈建议更新。",
+  "content": "5.4.5修复版：5GA助手同步上游1.4.5；QPE模式改名、首次弹窗关闭；海外6位代码可输；双卡同码、CarrierLab测试码、CarrierDefault残留误拦修复；IMS补段、不免+86修复。强烈建议更新。",
   "enabled": true,
   "everyLaunch": true,
-  "id": "2026-12-29-v544-build196",
-  "latestBuild": 196,
-  "message": "5.4.4修复版：卡贴/MEP假身份保留修复，LTE打不了电话修复；残留深清，五链接断链不再整单回滚；基带写入移到第二位。强烈建议更新。",
-  "title": "5.4.4修复版",
+  "id": "2026-12-29-v545-build211",
+  "latestBuild": 211,
+  "message": "5.4.5修复版：5GA助手同步上游1.4.5；QPE模式改名、首次弹窗关闭；海外6位代码可输；双卡同码、CarrierLab测试码、CarrierDefault残留误拦修复；IMS补段、不免+86修复。强烈建议更新。",
+  "title": "5.4.5修复版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.4.4"
+  "latestVersion": "5.4.5"
 }
