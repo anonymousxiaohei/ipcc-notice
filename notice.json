@@ -6,7 +6,7 @@
   "enabled": true,
   "everyLaunch": false,
   "id": "2026-12-28-v541-build165",
-  "latestBuild": 165,
+  "latestBuild": 190,
   "message": "5.4.1修复版：独立5G变灰已修复；单卡/MEP/QPE/无卡贴兼容；残留预检。仍灰先恢复默认重启再一键。强烈建议更新。",
   "title": "5.4.1修复版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.4.1"
+  "latestVersion": "5.4.3"
 }
