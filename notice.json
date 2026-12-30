@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.5.0新版：运营商5GA助手解除18PM限制全部机型可进；新增网络测速双曲线、Ping监控百度王者抖音谷歌、WiFi/蜂窝/VPN可测、生成图片分享；QPE省电旧备份卡住修复；双卡同步修复。强烈建议更新。",
+  "content": "5.5.1新版：新 Logo；网络测速下载在上、分享图先预览再保存/分享且无白边，流量测速显示 4G/5G/5GA，曲线更流畅；修复切换主题后已打开页面卡片颜色残留需重开的问题；QPE/MEP 广电基带写入不再因 CarrierLab 清理整单拦截，保留假身份只写 Operator 侧。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-30-v550-build242",
-  "latestBuild": 242,
-  "message": "5.5.0新版：运营商5GA助手解除18PM限制全部机型可进；新增网络测速双曲线、Ping监控百度王者抖音谷歌、WiFi/蜂窝/VPN可测、生成图片分享；QPE省电旧备份卡住修复；双卡同步修复。强烈建议更新。",
-  "title": "5.5.0新版",
+  "id": "2026-12-30-v551-build247",
+  "latestBuild": 247,
+  "message": "5.5.1新版：新 Logo；网络测速下载在上、分享图先预览再保存/分享且无白边，流量测速显示 4G/5G/5GA，曲线更流畅；修复切换主题后已打开页面卡片颜色残留需重开的问题；QPE/MEP 广电基带写入不再因 CarrierLab 清理整单拦截，保留假身份只写 Operator 侧。强烈建议更新。",
+  "title": "5.5.1新版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.5.0"
+  "latestVersion": "5.5.1"
 }
