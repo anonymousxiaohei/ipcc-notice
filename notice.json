@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.4.5修复版：5GA助手同步上游1.4.5；QPE模式改名、首次弹窗关闭；海外6位代码可输；双卡同码、CarrierLab测试码、CarrierDefault残留误拦修复；IMS补段、不免+86修复。强烈建议更新。",
+  "content": "5.5.0新版：运营商5GA助手解除18PM限制全部机型可进；新增网络测速双曲线、Ping监控百度王者抖音谷歌、WiFi/蜂窝/VPN可测、生成图片分享；QPE省电旧备份卡住修复；双卡同步修复。强烈建议更新。",
   "enabled": true,
   "everyLaunch": true,
-  "id": "2026-12-29-v545-build211",
-  "latestBuild": 211,
-  "message": "5.4.5修复版：5GA助手同步上游1.4.5；QPE模式改名、首次弹窗关闭；海外6位代码可输；双卡同码、CarrierLab测试码、CarrierDefault残留误拦修复；IMS补段、不免+86修复。强烈建议更新。",
-  "title": "5.4.5修复版",
+  "id": "2026-12-30-v550-build242",
+  "latestBuild": 242,
+  "message": "5.5.0新版：运营商5GA助手解除18PM限制全部机型可进；新增网络测速双曲线、Ping监控百度王者抖音谷歌、WiFi/蜂窝/VPN可测、生成图片分享；QPE省电旧备份卡住修复；双卡同步修复。强烈建议更新。",
+  "title": "5.5.0新版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.4.5"
+  "latestVersion": "5.5.0"
 }
