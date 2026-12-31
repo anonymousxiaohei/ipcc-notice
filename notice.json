@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.5.1新版：新 Logo；网络测速下载在上、分享图先预览再保存/分享且无白边，流量测速显示 4G/5G/5GA，曲线更流畅；修复切换主题后已打开页面卡片颜色残留需重开的问题；QPE/MEP 广电基带写入不再因 CarrierLab 清理整单拦截，保留假身份只写 Operator 侧。强烈建议更新。",
+  "content": "5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-30-v551-build247",
-  "latestBuild": 247,
-  "message": "5.5.1新版：新 Logo；网络测速下载在上、分享图先预览再保存/分享且无白边，流量测速显示 4G/5G/5GA，曲线更流畅；修复切换主题后已打开页面卡片颜色残留需重开的问题；QPE/MEP 广电基带写入不再因 CarrierLab 清理整单拦截，保留假身份只写 Operator 侧。强烈建议更新。",
-  "title": "5.5.1新版",
+  "id": "2026-12-31-v552-build256",
+  "latestBuild": 256,
+  "message": "5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
+  "title": "5.5.2新版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.5.1"
+  "latestVersion": "5.5.2"
 }
