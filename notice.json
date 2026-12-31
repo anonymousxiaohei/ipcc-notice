@@ -2,13 +2,13 @@
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
   "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
+  "content": "新年快乐，谢谢支持🎆 5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2026-12-31-v552-build256",
+  "id": "2027-01-01-v552-build256-newyear",
   "latestBuild": 256,
-  "message": "5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
-  "title": "5.5.2新版",
+  "message": "新年快乐，谢谢支持🎆 5.5.2新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
+  "title": "5.5.2新版 · 新年快乐",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
