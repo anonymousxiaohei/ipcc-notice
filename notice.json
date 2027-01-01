@@ -1,14 +1,14 @@
 {
   "buttonEnabled": true,
   "buttonTitle": "去抖音主页",
-  "buttonURL": "https://v.douyin.com/YYbhwwHEQ3k/",
-  "content": "新年快乐，谢谢支持🎆 5.5.3新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；签名身份不一致执行前拦截；诊断分信号/配置授权两行，原生SA未锁定明示；语音与数据开关全显示，VoNR默认关；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
+  "buttonURL": "https://v.douyin.com/YYbhwHEQ3k/",
+  "content": "5.5.4新版：授权层更新占位载体Library回退；基带哈希误报修复；签名拦截诊断；5GA上游1.5.0同步；测速优化。强烈建议更新。",
   "enabled": true,
   "everyLaunch": false,
-  "id": "2027-01-01-v553-build259",
-  "latestBuild": 259,
-  "message": "新年快乐，谢谢支持🎆 5.5.3新版：5GA助手同步上游1.5.0，新增港澳漫游、CUniq/Singtel运营商、目录防回写锁、老高通全量模式；备份恢复加固、诊断摘要一屏；测速下载四源聚合上限5GB；签名身份不一致执行前拦截；诊断分信号/配置授权两行，原生SA未锁定明示；语音与数据开关全显示，VoNR默认关；修复主题切换、广电基带写入拦截、残留回滚。强烈建议更新。执行前先自检：签名身份问题无、授权active。",
-  "title": "5.5.3新版 · 新年快乐",
+  "id": "2027-01-01-v554-build262",
+  "latestBuild": 262,
+  "message": "5.5.4新版：授权层更新占位载体Library回退；基带哈希误报修复；签名拦截诊断；5GA上游1.5.0同步；测速优化。强烈建议更新。",
+  "title": "5.5.4新版",
   "pingURL": "https://ipcc-usage.anonymousxiaobai.workers.dev/ping",
   "ads": [
     {
@@ -47,5 +47,5 @@
       "linkURL": ""
     }
   ],
-  "latestVersion": "5.5.3"
+  "latestVersion": "5.5.4"
 }
