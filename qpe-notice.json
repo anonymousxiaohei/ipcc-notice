@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-03-qpe-110-build20",
+  "enabled": true,
+  "everyLaunch": false,
+  "title": "新推出的巨魔用户专属的 QPE守卫",
+  "message": "新推出的巨魔用户专属的 QPE守卫，Bug较多，有问题可以反馈。",
+  "latestVersion": "1.1.0",
+  "latestBuild": 20,
+  "buttonEnabled": true,
+  "buttonTitle": "去抖音主页",
+  "buttonURL": "https://v.douyin.com/YYbhwHEQ3k/",
+  "ads": [
+    {
+      "enabled": true,
+      "imageURL": "https://i.imgs.ovh/2026/12/27/461b694784afdf9d233fdf657cc06ba2.jpg",
+      "linkURL": "https://www.xgkjgsm.com"
+    }
+  ]
+}
